@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tip Spacey</title>
+<meta name="description" content="Tips are never expected and always appreciated. Send one through StreamElements, or pick something from my Throne wishlist.">
+<link rel="canonical" href="https://spacey.gg/tip">
+<link rel="icon" href="/spacey.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://spacey.gg/tip">
+<meta property="og:title" content="Tip Spacey">
+<meta property="og:description" content="Tips are never expected and always appreciated.">
+<meta property="og:image" content="https://spacey.gg/spacey.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* Same merch theme as the home page: lavender, near-black, off-white, black bars. */
+:root{--paper:#F6F6F6;--lav:#D8C4F6;--ink:#0E0E10;--mute:#55505C;--violet:#5B2E91;--font:'Poppins',system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ink)}
+a:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+h1,h2{font-weight:900;line-height:1.04;margin:0;text-transform:uppercase;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.bar{display:inline-block;background:var(--ink);color:var(--paper);padding:.04em .3em;border-radius:.14em;font-weight:900;text-transform:uppercase;line-height:1.15}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:10px;font-weight:800;font-size:16px;text-transform:uppercase;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.fill{background:var(--ink);color:var(--paper)}.btn.fill:hover{background:var(--violet);border-color:var(--violet)}
+.btn.big{min-height:68px;padding:0 40px;font-size:20px}
+
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;padding:20px 24px;font-size:15px}
+.top .name{font-size:26px;text-decoration:none;color:var(--paper)}
+.top .name sup{font-size:.45em}
+.top a.back{text-decoration:none;font-weight:600}
+.top a.back:hover{color:var(--violet)}
+
+.panel{background:var(--lav);border-radius:28px;padding:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:48px;align-items:center}
+.panel .text{min-width:0;display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.panel h1{font-size:clamp(40px,6vw,72px)}
+.panel p{max-width:46ch}
+.panel img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:12px;border:6px solid var(--ink);box-shadow:14px 14px 0 var(--ink)}
+.fine{font-size:14px;color:var(--mute)}
+
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px;margin:28px 0 0}
+.more a{display:flex;flex-direction:column;gap:4px;padding:22px 24px;border:2px solid var(--ink);border-radius:12px;text-decoration:none;background:var(--paper);transition:background .2s,transform .2s}
+.more a:hover{background:var(--lav);transform:translate(-2px,-2px)}
+.more b{font-weight:900;font-size:20px;text-transform:uppercase}
+.more span{font-size:14.5px;color:var(--mute)}
+
+footer{padding:40px 0 56px;font-size:14px;color:var(--mute)}
+@media (max-width:860px){.panel{grid-template-columns:minmax(0,1fr);padding:36px 24px 44px;gap:36px}.panel img{max-width:300px;justify-self:center;box-shadow:10px 10px 0 var(--ink)}.btn.big{width:100%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+<a class="name bar" href="/">Spacey<sup>™</sup></a>
+<a class="back" href="/">Back to spacey.gg</a>
+</header>
+
+<main class="wrap">
+<div class="panel">
+<div class="text">
+<span class="eyebrow">Support the stream</span>
+<h1>Tips keep the <span class="bar">boops</span> coming.</h1>
+<p>Tips are never expected and always appreciated. They show up on stream with your message, and they go straight back into the stream.</p>
+<a class="btn fill big" href="TIP_LINK">Send a tip</a>
+<p class="fine">Opens my StreamElements tip page, where the payment is handled. Tips are non-refundable.</p>
+</div>
+<img src="spacey.jpg" alt="Spacey smiling at the camera with her hand under her chin" width="340" height="340">
+</div>
+
+<div class="more">
+<a href="https://throne.com/spaceyspiff"><b>Send a gift</b><span>Pick something from my Throne wishlist instead.</span></a>
+<a href="https://twitch.tv/spacey"><b>Sub or follow</b><span>Watching and chatting on Twitch helps just as much.</span></a>
+<a href="https://discord.gg/spaceyverse"><b>Join the Discord</b><span>Free, and where chat hangs out between streams.</span></a>
+</div>
+</main>
+
+<footer class="wrap">
+<span>© Spacey · <a href="/">spacey.gg</a></span>
+</footer>
+
+</body>
+</html>
